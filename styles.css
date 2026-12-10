@@ -1,0 +1,138 @@
+body{
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', Times, serif;
+    background-color: #0E7490;
+}
+
+#startingScreen{
+    border: 1px solid black;
+    width: 40vw;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6D28D9;
+    border-radius: 20px;
+}
+
+#startingButton{
+    width: 15vw;
+    height: 10vh;
+    font-size: 2rem;
+    font-family: inherit;
+    background-color: #BE185D;
+    color: white;
+    border-radius: 10px;
+}
+
+#form{
+    border: 1px solid black;
+    width: 40vw;
+    height: 35vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #115E59;
+    border-radius: 20px;
+    font-size: 1.5rem;
+    gap: 2vh;
+}
+
+#submitButton{
+    font-family: inherit;
+    font-size: inherit;
+    background-color: #BE185D;
+    color: white;
+    width: 10vw;
+    height: 5vh;
+    border-radius: 8px;
+}
+
+input{
+    width: 15vw;
+}
+
+label{
+    font-weight: 700;
+    color: white;
+}
+
+/* ************************************************************************** */
+#gameBoard{
+    width: 35vw;
+    height: 35vw;
+    border: 1px solid white;
+    border-radius: 20px;
+    display: none;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    background-color: #334155;
+    color: white;
+}
+
+#gameBoard > div{
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+}
+#one{
+    border-top-left-radius: 20px;
+}
+#three{
+    border-top-right-radius: 20px;
+}
+#seven{
+    border-bottom-left-radius: 20px;
+}
+#nine{
+    border-bottom-right-radius: 20px;
+
+}
+
+#endGame{
+    border: 1px solid black;
+    width: 40vw;
+    height: 40vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: #6D28D9;
+    border-radius: 20px;
+    flex-direction: column;
+    font-size: 2rem;
+}
+
+.playerScores{
+    display: flex;
+    width: 100%;
+    height: 70%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin-left: 5vw;
+    color: white;
+}
+
+.startGame{
+    font-size: 1.2rem;
+    width: 17vw;
+    height: 7vh;
+    background-color: #BE185D;
+    color: white;
+    border-radius: 20px;
+}
+
+.playAgain{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+}
